@@ -148,20 +148,6 @@ Passionate about Web Application Security, Vulnerability Assessment, and Penetra
 
 ---
 
-## 🤝 Connect With Me
-
-📧 **Email:** [Sujalkarnwal174@gmail.com](mailto\:Sujalkarnwal174@gmail.com)
-
-📱 **Phone:** +91 9105400617
-
-📍 **Location:** Muzaffarnagar, Uttar Pradesh, India
-
-🔗 **LinkedIn:** [Add Your LinkedIn Profile](#)
-
-🐙 **GitHub:** [sujal872](https://github.com/sujal872)
-
----
-
 \<p align="center">
 &#x20; \<b>🔐 Breaking Vulnerabilities, Building Security.\</b>
 \</p>
