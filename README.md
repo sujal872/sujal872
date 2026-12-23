@@ -1,155 +1,105 @@
-# 🔐 SUJAL | VAPT ANALYST
+# Hi, I'm Sujal 👋
 
-**Web Application Penetration Tester | Aspiring VAPT Analyst**
+### VAPT Analyst | Web Application Security
 
-Passionate about Web Application Security, Vulnerability Assessment, and Penetration Testing.
+Interested in Web Application Security, Vulnerability Assessment, and Penetration Testing. I enjoy identifying security vulnerabilities, performing hands-on testing in controlled labs, and developing Python-based cybersecurity tools.
 
----
-
-## 💫 About Me
-
-- 🔐 Aspiring VAPT Analyst & Web Application Penetration Tester
-- 🎓 BCA Graduate (2026)
-- 🛡️ Hands-on experience in Web Application Security Testing
+- 🔐 Web Application Security & VAPT
 - 🏆 TryHackMe – Top 2% Globally
-- 🎯 Completed 150+ TryHackMe hands-on labs
-- 💻 Experienced with DVWA, OWASP Juice Shop & Web Security Testing Labs
-- 🔍 Interested in identifying, analyzing, and documenting security vulnerabilities
-- 🚀 Building practical cybersecurity tools and automation projects
-
-**Current Goal:** To start my career in VAPT / Web Application Security and contribute to real-world security assessments.
+- 🎯 150+ Hands-on Labs
+- 💻 Python & Security Automation
 
 ---
 
-## 💻 Technical Skills
+## Technical Skills
 
-### 🌐 Web Application Security
-
-
-
-\
-
-
-- SQL Injection (Error-based, Union-based, Blind, Time-based)
-- Cross-Site Scripting (Reflected, Stored, DOM-based)
+**Web Application Security**
+- SQL Injection (SQLi)
+- Cross-Site Scripting (XSS)
 - IDOR & Broken Access Control
+- CSRF & Broken Authentication
 - File Upload Vulnerabilities
 - Directory Traversal
-- CSRF & Broken Authentication
-- Manual Web Application Security Testing
-- Vulnerability Assessment & Reporting
+- OWASP Top 10
 
-### 🛠️ Security Tools
+**Security Tools**
 
+![Burp Suite](https://img.shields.io/badge/Burp%20Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
+![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=flat-square)
+![Nmap](https://img.shields.io/badge/Nmap-00457C?style=flat-square)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat-square&logo=wireshark&logoColor=white)
+![Metasploit](https://img.shields.io/badge/Metasploit-2596CD?style=flat-square)
+![Nikto](https://img.shields.io/badge/Nikto-333333?style=flat-square)
+![Gobuster](https://img.shields.io/badge/Gobuster-222222?style=flat-square)
 
+**Programming & Operating Systems**
 
-
-
-
-\
-
-
-### 💻 Programming & Operating Systems
-
-
-
-
-
-\
-
-
-### 🌍 Networking
-
-- TCP/IP, DNS, HTTP/HTTPS
-- SSL/TLS
-- Ports & Services
-- Network Scanning & Enumeration
-- Basic Network Security
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square&logo=gnubash&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-## 🚀 Featured Projects
+## Projects
 
-### 🔐 1. DomainHunter – Domain Reconnaissance Toolkit
+### DomainHunter – Domain Reconnaissance Tool
 
-**Python | DNS | WHOIS | SSL/TLS | OSINT**
+Python-based tool for domain information gathering and reconnaissance.
 
+- WHOIS Lookup
+- DNS Information Gathering
+- Reverse IP Lookup
+- DNS Blacklist Detection
+- SSL Certificate Analysis
+- JSON Report Generation
 
+[View Project](https://github.com/sujal872/DomainHunter)
 
-- Developed a Python-based domain reconnaissance toolkit.
-- Implemented WHOIS Lookup and DNS Information Gathering.
-- Added Reverse IP Lookup and DNS Blacklist Detection.
-- Implemented SSL Certificate Analysis.
-- Automated structured JSON report generation with timestamps.
+### NetSpecter – Network Scanning Tool
 
-### 👻 2. NetSpecter – Network Scanning & Reconnaissance Tool
+Python-based network reconnaissance tool inspired by Nmap.
 
-**Python | TCP/UDP | Port Scanning | Service Enumeration**
+- TCP/UDP Port Scanning
+- Banner Grabbing
+- Service Detection
+- Custom Port Selection
+- Multi-threaded Scanning
+- Scan Result Logging
 
+[View Project](https://github.com/sujal872/NetSpecter)
 
+### PhishSentinel – Phishing Detection Tool
 
-- Developed a Python-based network reconnaissance tool inspired by Nmap.
-- Implemented TCP/UDP port scanning.
-- Added Banner Grabbing and Service Detection.
-- Implemented Custom Port Selection and Scan Result Logging.
-- Developed a Multi-threaded Scanning Engine.
-
-### 🛡️ 3. PhishSentinel – Phishing Detection Tool
-
-**Python | URL Analysis | Phishing Detection**
-
-- Designed to analyze suspicious URLs, emails, and websites.
-- Identifies suspicious domain patterns and phishing indicators.
-- Evaluates domain credibility and generates risk scores.
+A tool focused on analyzing suspicious URLs, emails, and websites to identify phishing indicators and suspicious domain patterns.
 
 ---
 
-## 🧪 Hands-on Security Platforms
-
-
-\
-
+## Hands-on Platforms
 
 - TryHackMe – 150+ Labs | Top 2% Globally
-- DVWA – Web Application Security Testing
-- OWASP Juice Shop – Vulnerability Assessment & Testing
+- DVWA
+- OWASP Juice Shop
 
 ---
 
-## 🎓 Education
+## GitHub Statistics
 
-**Bachelor of Computer Applications (BCA)**
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sujal872&show_icons=true&theme=tokyonight" />
+</p>
 
-- Maa Shakumbhari University
-- Graduation: 2026
-- CGPA: 7.51
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sujal872&theme=tokyonight" />
+</p>
 
----
-
-## 📜 Certifications & Courses
-
-- Cyber Security with AI – Internshala
-- Jr Penetration Tester – TryHackMe (Ongoing)
-- TryHackMe Global Ranking – Top 2%
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sujal872&layout=compact&theme=tokyonight" />
+</p>
 
 ---
 
-## 📊 GitHub Analytics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=sujal872&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=sujal872\&show_icons=true\&theme=tokyonight)" />   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=sujal872&theme=tokyonight](https://github-readme-streak-stats.herokuapp.com/?user=sujal872\&theme=tokyonight)" /> \</p>
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=sujal872&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=sujal872\&layout=compact\&theme=tokyonight)" /> \</p>
-
-\<p align="center">   \<img src="[https://github-profile-trophy.vercel.app/?username=sujal872&theme=tokyonight&no-frame=true&margin-w=10](https://github-profile-trophy.vercel.app/?username=sujal872\&theme=tokyonight\&no-frame=true\&margin-w=10)" /> \</p>
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sujal872&theme=tokyo-night](https://github-readme-activity-graph.vercel.app/graph?username=sujal872\&theme=tokyo-night)" />
-\</p>
-
----
-
-\<p align="center">
-&#x20; \<b>🔐 Breaking Vulnerabilities, Building Security.\</b>
-\</p>
-
-\<!-- VAPT | Web Application Security | Penetration Testing -->
+<p align="center">
+  <i>Learning | Testing | Securing</i>
+</p>
